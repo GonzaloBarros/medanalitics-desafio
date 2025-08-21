@@ -1,0 +1,8 @@
+import { Router } from 'express';
+import AnalysisController from '../utils/AnalysisController';
+
+const router = Router();
+
+router.post('/analyze-sentiment', AnalysisController.analyzeSentiment);
+
+export default router;
